@@ -112,7 +112,7 @@ AI will **take parts of many jobs** and **create parts of new jobs**. Some roles
 - **NBER Working Paper (2023) – _Generative AI at Work_** (contact‑center field study; +14% productivity): https://www.nber.org/system/files/working_papers/w31161/w31161.pdf  
 - **MIT Working Paper (2023) – _Experimental Evidence on the Productivity Effects of Generative AI_** (writing tasks; −37% time, +0.4 SD quality): https://economics.mit.edu/sites/default/files/inline-files/Noy_Zhang_1.pdf
 
----
+
 
 ### Endnotes (inline citations)
 
