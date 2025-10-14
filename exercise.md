@@ -61,43 +61,43 @@ A good rule of thumb:
 
 ---
 
-4) What actually changes inside a job?
+## 4) What actually changes inside a job?
 
-1. Time allocation shifts: less rough‑drafting, more reviewing, prompting, verifying.  
-2. Quality bars rise: if AI drafts “good enough”, human value moves to problem framing, data/context curation, taste, and verification.  
-3. Skills portfolio updates: promptcraft, toolchain literacy (APIs, automation), security/privacy hygiene, critical reading of AI output.  
-4. Metrics change: throughput and cycle time improve; judgement errors (hallucinations, misclassifications) become the new bottlenecks to manage.
+1. **Time allocation** shifts: less rough‑drafting, more reviewing, prompting, verifying.  
+2. **Quality bars** rise: if AI drafts “good enough”, human value moves to **problem framing**, **data/context curation**, **taste**, and **verification**.  
+3. **Skills portfolio** updates: promptcraft, toolchain literacy (APIs, automation), security/privacy hygiene, critical reading of AI output.  
+4. **Metrics** change: throughput and cycle time improve; judgement errors (hallucinations, misclassifications) become the new bottlenecks to manage.
 
-Design principle for teams: Automate the boring, amplify the human.
+> **Design principle for teams**: Automate the boring, amplify the human.
 
 ---
 
-5) What should you (a first‑year IT student) do?
+## 5) What should you (a first‑year IT student) do?
 
-- Master the basics of data + automation: get comfortable with CSVs, APIs, and workflow tools (n8n, GitHub Actions).  
-- Practice “prompt → verify → ship”: use AI to draft, but always check sources, test outputs, and document assumptions.  
-- Build a visible portfolio: small public repos showing before/after with and without AI (README demos, notebooks).  
-- Invest in durable skills: systems thinking, communication, security mindset, and domain context.  
-- Work in pairs/teams: peer review catches model errors and improves your prompts and specs.  
+- **Master the basics of data + automation**: get comfortable with CSVs, APIs, and workflow tools (n8n, GitHub Actions).  
+- **Practice “prompt → verify → ship”**: use AI to draft, but always check sources, test outputs, and document assumptions.  
+- **Build a visible portfolio**: small public repos showing before/after with and without AI (README demos, notebooks).  
+- **Invest in durable skills**: systems thinking, communication, security mindset, and domain context.  
+- **Work in pairs/teams**: peer review catches model errors and improves your prompts and specs.  
 
 A simple checklist for any AI‑assisted task:
 
 - [ ] Define the task and acceptance criteria.  
-- [ ] Draft with AI and log prompts.  
-- [ ] Verify: test, cite sources, run sanity checks.  
-- [ ] Document what the tool did vs. what you did.  
+- [ ] Draft with AI and **log prompts**.  
+- [ ] **Verify**: test, cite sources, run sanity checks.  
+- [ ] Document what the tool did vs. what **you** did.  
 - [ ] Commit in small steps with clear messages.  
 
 ---
 
-6) Policy and management levers (why this matters for outcomes)
+## 6) Policy and management levers (why this matters for outcomes)
 
-- Reskilling at scale (short, modular programs) to help workers cross into rising occupations.  
-- Job redesign: let humans own goals and judgement, while AI handles defined sub‑tasks.  
-- Guardrails: data protection, bias testing, provenance/watermarking, and incident response.  
-- Safety nets: transition support where displacement is concentrated.  
+- **Reskilling at scale** (short, modular programs) to help workers cross into rising occupations.  
+- **Job redesign**: let humans own goals and judgement, while AI handles defined sub‑tasks.  
+- **Guardrails**: data protection, bias testing, provenance/watermarking, and incident response.  
+- **Safety nets**: transition support where displacement is concentrated.  
 
-Reality check: AI’s net effects depend on choices—of firms (deployment), governments (policy), and individuals (skills).
+> **Reality check**: AI’s net effects depend on **choices**—of firms (deployment), governments (policy), and individuals (skills).
 
 ---
 
