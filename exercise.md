@@ -72,7 +72,7 @@ A good rule of thumb:
 
 </br>
 
-## 5) What should you (a first‑year IT student) do?
+## 5) What should you *(a first‑year IT student)* do?
 
 - **Master the basics of data + automation**: get comfortable with CSVs, APIs, and workflow tools (n8n, GitHub Actions).  
 - **Practice “prompt → verify → ship”**: use AI to draft, but always check sources, test outputs, and document assumptions.  
@@ -90,7 +90,7 @@ A simple checklist for any AI‑assisted task:
 
 </br>
 
-## 6) Policy and management levers (why this matters for outcomes)
+## 6) Policy and management levers *(why this matters for outcomes)*
 
 - **Reskilling at scale** (short, modular programs) to help workers cross into rising occupations.  
 - **Job redesign**: let humans own goals and judgement, while AI handles defined sub‑tasks.  
@@ -119,7 +119,7 @@ AI will **take parts of many jobs** and **create parts of new jobs**. Some roles
 
 </br>
 
-### Endnotes (inline citations)
+### Endnotes *(inline citations)*
 
 [^nber]: Brynjolfsson, E. et al. (2023). Generative AI at Work. NBER Working Paper w31161.  
 [^noyzhang]: Noy, S. & Zhang, W. (2023). Experimental Evidence on the Productivity Effects of Generative AI. MIT Working Paper.  
