@@ -121,7 +121,7 @@ AI will **take parts of many jobs** and **create parts of new jobs**. Some roles
 
 ### Endnotes (inline citations)
 
-[^nber]* Brynjolfsson, E. et al. (2023). Generative AI at Work. NBER Working Paper w31161.  
+[^nber]: Brynjolfsson, E. et al. (2023). Generative AI at Work. NBER Working Paper w31161.  
 [^noyzhang]: Noy, S. & Zhang, W. (2023). Experimental Evidence on the Productivity Effects of Generative AI. MIT Working Paper.  
 [^imfblog]: Georgieva, K. (2024). AI Will Transform the Global Economy. Let’s Make Sure It Benefits Humanity. IMF Blog.  
 [^ilo]: ILO (2023). Generative AI and Jobs: A global analysis of potential effects on job quantity and quality.  
