@@ -35,7 +35,7 @@ A good rule of thumb:
 **Medium‑term labor‑market exposure (macro evidence).**  
 - The **IMF** estimates about **40% of global employment** is exposed to AI (higher in advanced economies), with mixed effects: some jobs will be complemented (higher productivity, possibly higher wages), others displaced.[^imfblog]  
 - An **ILO** global analysis (using ISCO data + GPT‑4 task mapping) suggests most occupations are **more exposed to augmentation than full automation**; clerical work shows the highest automation exposure.[^ilo]  
-- The **OECD Employment Outlook** finds early deployments more often **change job quality and tasks** than reduce employment outright—so far. Effects on job quantity may lag adoption.[^oecd]
+- The **OECD Employment Outlook** finds early deployments more often **change job quality and tasks** than reduce employment outright—_so far_. Effects on job quantity may lag adoption.[^oecd]
 
 **Forecasts (always uncertain).**  
 - The **WEF Future of Jobs 2025** projects ~**170 million jobs created** and ~**92 million displaced** globally by 2030 (a **net +78 million**), driven by tech, green transition, and demographics. Skills needs will shift toward AI/data, cybersecurity, and adaptability.[^wef2025]  
@@ -68,7 +68,7 @@ A good rule of thumb:
 3. **Skills portfolio** updates: promptcraft, toolchain literacy (APIs, automation), security/privacy hygiene, critical reading of AI output.  
 4. **Metrics** change: throughput and cycle time improve; judgement errors (hallucinations, misclassifications) become the new bottlenecks to manage.
 
-> Design principle for teams: Automate the boring, amplify the human.
+> **Design principle for teams**: Automate the boring, amplify the human.
 
 ---
 
@@ -97,7 +97,7 @@ A simple checklist for any AI‑assisted task:
 - **Guardrails**: data protection, bias testing, provenance/watermarking, and incident response.  
 - **Safety nets**: transition support where displacement is concentrated.  
 
-**Reality check**: AI’s net effects depend on **choices**—of firms (deployment), governments (policy), and individuals (skills).
+> **Reality check**: AI’s net effects depend on **choices**—of firms (deployment), governments (policy), and individuals (skills).
 
 ---
 
