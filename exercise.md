@@ -103,9 +103,9 @@ A simple checklist for any AI‑assisted task:
 
 ## 7) So… will AI take our jobs?
 
-AI will take parts of many jobs and create parts of new jobs. Some roles will shrink; others will grow; almost all will change. If you learn to use the tools, validate their output, and ship work that combines AI scale with human judgement, you’re positioning yourself on the opportunity side of that change.
+AI will **take parts of many jobs** and **create parts of new jobs**. Some roles will shrink; others will grow; almost all will **change**. If you learn to **use** the tools, **validate** their output, and **ship** work that combines AI scale with human judgement, you’re positioning yourself on the opportunity side of that change.
 
----
+</br>
 
 ## References & further reading
 
