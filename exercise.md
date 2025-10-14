@@ -92,14 +92,14 @@ A simple checklist for any AI‑assisted task:
 
 ## 6) Policy and management levers (why this matters for outcomes)
 
-- Reskilling at scale (short, modular programs) to help workers cross into rising occupations.  
-- Job redesign: let humans own goals and judgement, while AI handles defined sub‑tasks.  
-- Guardrails: data protection, bias testing, provenance/watermarking, and incident response.  
-- Safety nets: transition support where displacement is concentrated.  
+- **Reskilling at scale** (short, modular programs) to help workers cross into rising occupations.  
+- **Job redesign**: let humans own goals and judgement, while AI handles defined sub‑tasks.  
+- **Guardrails**: data protection, bias testing, provenance/watermarking, and incident response.  
+- **Safety nets**: transition support where displacement is concentrated.  
 
-Reality check: AI’s net effects depend on choices—of firms (deployment), governments (policy), and individuals (skills).
+> **Reality check**: AI’s net effects depend on **choices**—of firms (deployment), governments (policy), and individuals (skills).
 
----
+</br>
 
 ## 7) So… will AI take our jobs?
 
