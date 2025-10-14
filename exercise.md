@@ -109,15 +109,15 @@ AI will **take parts of many jobs** and **create parts of new jobs**. Some roles
 
 ## References & further reading
 
-- WEF – Future of Jobs Report 2025 (summary & figures; jobs created/displaced, skills): https://www.weforum.org/stories/2025/01/future-of-jobs-report-2025-jobs-of-the-future-and-the-skills-you-need-to-get-them/  
-- IMF (Kristalina Georgieva) – “AI Will Transform the Global Economy” (40% of jobs exposed; policy framing): https://www.imf.org/en/Blogs/Articles/2024/01/14/ai-will-transform-the-global-economy-lets-make-sure-it-benefits-humanity  
-- ILO Working Paper (2023) – Generative AI and Jobs (augmentation vs automation; clerical exposure): https://webapps.ilo.org/static/english/intserv/working-papers/wp096/index.html  
-- OECD Employment Outlook 2023 – AI & Labour Market (early evidence on job quality, lagged quantity effects): https://www.oecd.org/en/publications/oecd-employment-outlook-2023_08785bba-en/full-report.html  
-- McKinsey Global Institute (2024) – A New Future of Work (27–30% of hours automated; transitions): https://www.mckinsey.com/mgi/our-research/a-new-future-of-work-the-race-to-deploy-ai-and-raise-skills-in-europe-and-beyond  
-- NBER Working Paper (2023) – Generative AI at Work (contact‑center field study; +14% productivity): https://www.nber.org/system/files/working_papers/w31161/w31161.pdf  
-- MIT Working Paper (2023) – Experimental Evidence on the Productivity Effects of Generative AI (writing tasks; −37% time, +0.4 SD quality): https://economics.mit.edu/sites/default/files/inline-files/Noy_Zhang_1.pdf
+- **WEF – Future of Jobs Report 2025** (summary & figures; jobs created/displaced, skills): https://www.weforum.org/stories/2025/01/future-of-jobs-report-2025-jobs-of-the-future-and-the-skills-you-need-to-get-them/  
+- **IMF (Kristalina Georgieva) – “AI Will Transform the Global Economy”** (40% of jobs exposed; policy framing): https://www.imf.org/en/Blogs/Articles/2024/01/14/ai-will-transform-the-global-economy-lets-make-sure-it-benefits-humanity  
+- **ILO Working Paper (2023) – Generative AI and Jobs** (augmentation vs automation; clerical exposure): https://webapps.ilo.org/static/english/intserv/working-papers/wp096/index.html  
+- **OECD Employment Outlook 2023 – AI & Labour Market** (early evidence on job quality, lagged quantity effects): https://www.oecd.org/en/publications/oecd-employment-outlook-2023_08785bba-en/full-report.html  
+- **McKinsey Global Institute (2024) – A New Future of Work** (27–30% of hours automated; transitions): https://www.mckinsey.com/mgi/our-research/a-new-future-of-work-the-race-to-deploy-ai-and-raise-skills-in-europe-and-beyond  
+- **NBER Working Paper (2023) – Generative AI at Work** (contact‑center field study; +14% productivity): https://www.nber.org/system/files/working_papers/w31161/w31161.pdf  
+- **MIT Working Paper (2023) – Experimental Evidence on the Productivity Effects of Generative AI** (writing tasks; −37% time, +0.4 SD quality): https://economics.mit.edu/sites/default/files/inline-files/Noy_Zhang_1.pdf
 
----
+</br>
 
 ### Endnotes (inline citations)
 
