@@ -24,7 +24,7 @@ A good rule of thumb:
 
 > **Key idea: Tasks** are automated; **jobs** are redesigned.
 
----
+</br>
 
 ## 2) What the best recent evidence says
 
@@ -43,7 +43,7 @@ A good rule of thumb:
 
 > **Takeaway**: In the near term, AI looks more like a **broad productivity booster** and **task reshuffler** than a universal job destroyer. Over time, transitions could be large—and uneven.
 
----
+</br>
 
 ## 3) Who’s at risk, who benefits?
 
