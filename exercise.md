@@ -22,7 +22,7 @@ A good rule of thumb:
 | Experience → productivity gains. | AI can **compress the experience curve** for juniors. |
 | Skills decay without practice. | Continuous learning + AI tools becomes part of the job. |
 
-> Key idea: Tasks are automated; jobs are redesigned.
+> **Key idea: Tasks** are automated; **jobs** are redesigned.
 
 ---
 
@@ -57,7 +57,7 @@ A good rule of thumb:
 - Skilled trades and on‑site physical work (until robots catch up).  
 - Jobs requiring domain knowledge + judgement + accountability (software, product, data, law—augmented rather than replaced).
 
-**Early career boost:** The contact‑center study and lab experiments show AI can **encode and spread best practices**, letting juniors perform closer to seniors sooner. That raises **productivity**—and sometimes **wage pressure**—but may also compress career ladders unless organizations redesign roles.
+**Early career boost:** The contact‑center study and lab experiments show AI can **encode and spread best practices**, letting juniors perform closer to seniors sooner. That raises **productivity**—and sometimes **wage pressure**—but may also **compress career ladders** unless organizations redesign roles.
 
 ---
 
@@ -68,7 +68,7 @@ A good rule of thumb:
 3. **Skills portfolio** updates: promptcraft, toolchain literacy (APIs, automation), security/privacy hygiene, critical reading of AI output.  
 4. **Metrics** change: throughput and cycle time improve; judgement errors (hallucinations, misclassifications) become the new bottlenecks to manage.
 
-> **Design principle for teams:** Automate the boring, amplify the human.
+> **Design principle for teams:** *Automate the boring, amplify the human.*
 
 ---
 
@@ -119,7 +119,7 @@ AI will **take parts of many jobs** and **create parts of new jobs.** Some roles
 
 ---
 
-## Endnotes (inline citations)
+### Endnotes (inline citations)
 
 [^nber]: Brynjolfsson, E. et al. (2023). Generative AI at Work. NBER Working Paper w31161.  
 [^noyzhang]: Noy, S. & Zhang, W. (2023). Experimental Evidence on the Productivity Effects of Generative AI. MIT Working Paper.  
