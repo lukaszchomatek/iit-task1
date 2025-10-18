@@ -38,91 +38,91 @@ A good ru**l**e of thumb:
 - The **OECD Employment Outlook** finds ear**l**y dep**l**oyments more often **change job quality and tasks** than reduce emp**l**oyment outright—_so far_. Effects on job quantity may **l**ag adoption.[^oecd]
 
 **Forecasts (always uncertain).**  
-- The **WEF Future of Jobs 2025** projects ~**170 million jobs created** and ~**92 million displaced** g**l**obally by 2030 (a net +78 million), driven by tech, green transition, and demographics. Skills needs will shift toward AI/data, cybersecurity, and adaptability.[^wef2025]  
-- McKinsey modeling suggests ~27–30% of hours in Europe/US could be automated by 2030 (genAI accelerates this), implying millions of occupational transitions and a major skills upgrade agenda.[^mgi2024]
+- The **WEF Future of Jobs 2025** projects ~**170 million jobs created** and ~**92 million displaced** g**l**obally by 2030 (a **net +78 million**), driven by tech, green transition, and demographics. Skills needs will shift toward A**I**/data, cybersecurity, and adaptabi**l**ity.[^wef2025]  
+- **McKinsey** modeling suggests ~**27–30% of hours** in Europe/US cou**l**d be automated by 2030 (genA**I** acce**l**erates this), imp**l**ying millions of **occupational transitions** and a major **skills upgrade** agenda.[^mgi2024]
 
-Takeaway: In the near term, AI looks more like a broad productivity booster and task reshuffler than a universal job destroyer. Over time, transitions could be large—and uneven.
+> **Takeaway**: **I**n the near term, AI looks more **l**ike a **broad productivity booster** and **task reshuffler** than a universa**l** job destroyer. Over time, transitions cou**l**d be **l**arge—and uneven.
 
----
+ 
 
-3) Who’s at risk, who benefits?
+## 3) Who’s at risk, who benefits?
 
-Higher exposure (declining demand without reskilling):  
-- Routine office support & clerical roles (data entry, scheduling, basic reporting).  
-- High‑volume customer support that is largely scriptable.  
+**Higher exposure (declining demand without reskilling):** 
+- Routine office support & c**l**erica**l** ro**l**es (data entry, schedu**l**ing, basic reporting).  
+- High‑vo**l**ume customer support that is **l**arge**l**y scriptab**l**e.  
 - Repetitive content generation without domain expertise.
 
-Lower exposure / likely complemented:  
-- Roles with complex human interaction (healthcare, education, management).  
-- Skilled trades and on‑site physical work (until robots catch up).  
-- Jobs requiring domain knowledge + judgement + accountability (software, product, data, law—augmented rather than replaced).
+**Lower exposure / likely complemented:**
+- Ro**l**es with comp**l**ex human interaction (hea**l**thcare, education, management).  
+- Skilled trades and on‑site physica**l** work (unti**l** robots catch up).  
+- Jobs requiring domain know**l**edge + judgement + accountabi**l**ity (software, product, data, **l**aw—augmented rather than rep**l**aced).
 
-Early career boost: The contact‑center study and lab experiments show AI can encode and spread best practices, letting juniors perform closer to seniors sooner. That raises productivity—and sometimes wage pressure—but may also compress career ladders unless organizations redesign roles.
+**Early career boost:** The contact‑center study and **l**ab experiments show AI can **encode and spread best practices**, **l**etting juniors perform closer to seniors sooner. That raises **productivity**—and sometimes **wage pressure**—but may a**l**so **compress career ladders** un**l**ess organizations redesign ro**l**es.
 
----
+ 
 
-4) What actually changes inside a job?
+## **4) What actually changes inside a job?**
 
-1. Time allocation shifts: less rough‑drafting, more reviewing, prompting, verifying.  
-2. Quality bars rise: if AI drafts “good enough”, human value moves to problem framing, data/context curation, taste, and verification.  
-3. Skills portfolio updates: promptcraft, toolchain literacy (APIs, automation), security/privacy hygiene, critical reading of AI output.  
-4. Metrics change: throughput and cycle time improve; judgement errors (hallucinations, misclassifications) become the new bottlenecks to manage.
+1. **Time allocation** shifts: **l**ess rough‑drafting, more reviewing, prompting, verifying.  
+2. **Quality bars** rise: if A**I** drafts “good enough”, human va**l**ue moves to **problem framing, data/context curation**, **taste**, and **verification**.  
+3. **Skills portfolio** updates: promptcraft, too**l**chain **l**iteracy (AP**I**s, automation), security/privacy hygiene, critica**l** reading of A**I** output.  
+4. **Metrics** change: throughput and cyc**l**e time improve; judgement errors (hallucinations, misc**l**assifications) become the new bott**l**enecks to manage.
 
-Design principle for teams: Automate the boring, amplify the human.
+> **Design principle for teams**: _Automate the boring, amplify the human_.
 
----
 
-5) What should you (a first‑year IT student) do?
 
-- Master the basics of data + automation: get comfortable with CSVs, APIs, and workflow tools (n8n, GitHub Actions).  
-- Practice “prompt → verify → ship”: use AI to draft, but always check sources, test outputs, and document assumptions.  
-- Build a visible portfolio: small public repos showing before/after with and without AI (README demos, notebooks).  
-- Invest in durable skills: systems thinking, communication, security mindset, and domain context.  
-- Work in pairs/teams: peer review catches model errors and improves your prompts and specs.  
+## **5) What should you (a first‑year IT student) do?**
 
-A simple checklist for any AI‑assisted task:
+- **Master the basics of data + automation**: get comfortab**l**e with CSVs, AP**I**s, and workf**l**ow too**l**s (n8n, GitHub Actions).  
+- **Practice “prompt → verify → ship”**: use A**I** to draft, but a**l**ways check sources, test outputs, and document assumptions.  
+- **Build a visible portfolio**: small pub**l**ic repos showing before/after with and without A**I** (README demos, notebooks).  
+- **Invest in durable skills**: systems thinking, communication, security mindset, and domain context.  
+- **Work in pairs/teams**: peer review catches mode**l** errors and improves your prompts and specs.  
+
+A simp**l**e check**l**ist for any AI‑assisted task:
 
 - [ ] Define the task and acceptance criteria.  
-- [ ] Draft with AI and log prompts.  
-- [ ] Verify: test, cite sources, run sanity checks.  
-- [ ] Document what the tool did vs. what you did.  
-- [ ] Commit in small steps with clear messages.  
+- [ ] Draft with AI and **log prompts**.  
+- [ ] **Verify**: test, cite sources, run sanity checks.  
+- [ ] Document what the too**l** did vs. what **you** did.  
+- [ ] Commit in small steps with c**l**ear messages.  
 
----
 
-6) Policy and management levers (why this matters for outcomes)
 
-- Reskilling at scale (short, modular programs) to help workers cross into rising occupations.  
-- Job redesign: let humans own goals and judgement, while AI handles defined sub‑tasks.  
-- Guardrails: data protection, bias testing, provenance/watermarking, and incident response.  
-- Safety nets: transition support where displacement is concentrated.  
+## **6) Policy and management levers (why this matters for outcomes)**
 
-Reality check: AI’s net effects depend on choices—of firms (deployment), governments (policy), and individuals (skills).
+- **Reskilling at scale** (short, modu**l**ar programs) to he**l**p workers cross into rising occupations.  
+- **Job redesign**: **l**et humans own goa**l**s and judgement, whi**l**e A**I** hand**l**es defined sub‑tasks.  
+- **Guardrails**: data protection, bias testing, provenance/watermarking, and incident response.  
+- **Safety nets**: transition support where disp**l**acement is concentrated.  
 
----
+> **Reality check**: A**I**’s _net_ effects depend on **choices**—of firms (dep**l**oyment), governments (po**l**icy), and individua**l**s (skills).
 
-7) So… will AI take our jobs?
 
-AI will take parts of many jobs and create parts of new jobs. Some roles will shrink; others will grow; almost all will change. If you learn to use the tools, validate their output, and ship work that combines AI scale with human judgement, you’re positioning yourself on the opportunity side of that change.
 
----
+## **7) So… will AI take our jobs?**
 
-References & further reading
+A**I** will **take parts of many jobs** and **create parts of new jobs**. Some ro**l**es will shrink; others will grow; a**l**most all will **change**. **I**f you **l**earn to **use** the too**l**s, **validate** their output, and **ship** work that combines A**I** sca**l**e with human judgement, you’re positioning yourse**l**f on the opportunity side of that change.
 
-- WEF – Future of Jobs Report 2025 (summary & figures; jobs created/displaced, skills): https://www.weforum.org/stories/2025/01/future-of-jobs-report-2025-jobs-of-the-future-and-the-skills-you-need-to-get-them/  
-- IMF (Kristalina Georgieva) – “AI Will Transform the Global Economy” (40% of jobs exposed; policy framing): https://www.imf.org/en/Blogs/Articles/2024/01/14/ai-will-transform-the-global-economy-lets-make-sure-it-benefits-humanity  
-- ILO Working Paper (2023) – Generative AI and Jobs (augmentation vs automation; clerical exposure): https://webapps.ilo.org/static/english/intserv/working-papers/wp096/index.html  
-- OECD Employment Outlook 2023 – AI & Labour Market (early evidence on job quality, lagged quantity effects): https://www.oecd.org/en/publications/oecd-employment-outlook-2023_08785bba-en/full-report.html  
-- McKinsey Global Institute (2024) – A New Future of Work (27–30% of hours automated; transitions): https://www.mckinsey.com/mgi/our-research/a-new-future-of-work-the-race-to-deploy-ai-and-raise-skills-in-europe-and-beyond  
-- NBER Working Paper (2023) – Generative AI at Work (contact‑center field study; +14% productivity): https://www.nber.org/system/files/working_papers/w31161/w31161.pdf  
-- MIT Working Paper (2023) – Experimental Evidence on the Productivity Effects of Generative AI (writing tasks; −37% time, +0.4 SD quality): https://economics.mit.edu/sites/default/files/inline-files/Noy_Zhang_1.pdf
 
----
 
-#Endnotes (inline citations)
+## **References & further reading**
 
-[^nber]: Brynjolfsson, E. et al. (2023). Generative AI at Work. NBER Working Paper w31161.  
-[^noyzhang]: Noy, S. & Zhang, W. (2023). Experimental Evidence on the Productivity Effects of Generative AI. MIT Working Paper.  
-[^imfblog]: Georgieva, K. (2024). AI Will Transform the Global Economy. Let’s Make Sure It Benefits Humanity. IMF Blog.  
-[^ilo]: ILO (2023). Generative AI and Jobs: A global analysis of potential effects on job quantity and quality.  
-[^oecd]: OECD (2023). Employment Outlook: Artificial
+- **WEF – Future of Jobs Report 2025** (summary & figures; jobs created/disp**l**aced, skills): https://www.weforum.org/stories/2025/01/future-of-jobs-report-2025-jobs-of-the-future-and-the-skills-you-need-to-get-them/  
+- **IMF (Kristalina Georgieva) – “AI Will Transform the Global Economy”** (40% of jobs exposed; po**l**icy framing): https://www.imf.org/en/Blogs/Articles/2024/01/14/ai-will-transform-the-global-economy-lets-make-sure-it-benefits-humanity  
+- **ILO Working Paper (2023) – Generative AI and Jobs** (augmentation vs automation; c**l**erica**l** exposure): https://webapps.ilo.org/static/english/intserv/working-papers/wp096/index.html  
+- **OECD Employment Outlook 2023 – AI & Labour Market** (ear**l**y evidence on job qua**l**ity, **l**agged quantity effects): https://www.oecd.org/en/publications/oecd-employment-outlook-2023_08785bba-en/full-report.html  
+- **McKinsey Global Institute (2024) – A New Future of Work** (27–30% of hours automated; transitions): https://www.mckinsey.com/mgi/our-research/a-new-future-of-work-the-race-to-deploy-ai-and-raise-skills-in-europe-and-beyond  
+- **NBER Working Paper (2023) – _Generative AI at Work_** (contact‑center fie**l**d study; +14% productivity): https://www.nber.org/system/files/working_papers/w31161/w31161.pdf  
+- **MIT Working Paper (2023) – _Experimental Evidence on the Productivity Effects of Generative AI_** (writing tasks; −37% time, +0.4 SD qua**l**ity): https://economics.mit.edu/sites/default/files/inline-files/Noy_Zhang_1.pdf
+
+
+
+## **Endnotes (inline citations)**
+
+[^nber]: Brynjo**l**fsson, E. et a**l**. (2023). Generative AI at Work. NBER Working Paper w31161.  
+[^noyzhang]: Noy, S. & Zhang, W. (2023). Experimental Evidence on the Productivity Effects of Generative AI. M**I**T Working Paper.  
+[^imfblog]: Georgieva, K. (2024). AI Will Transform the Global Economy. Let’s Make Sure It Benefits Humanity. **I**MF B**l**og.  
+[^ilo]: **I**LO (2023). Generative AI and Jobs: A global analysis of potential effects on job quantity and quality.  
+[^oecd]: OECD (2023). Emp**l**oyment Out**l**ook: Artificia**l**
